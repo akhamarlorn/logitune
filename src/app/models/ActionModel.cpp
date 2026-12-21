@@ -15,6 +15,8 @@ ActionModel::ActionModel(QObject *parent)
         // Edit
         { "Copy",                  "Copy selected content to clipboard",         "keystroke",         "Ctrl+C",            "Edit" },
         { "Cut",                   "Cut selected content to clipboard",          "keystroke",         "Ctrl+X",            "Edit" },
+        { "Delete",                "Press the Delete key",                       "keystroke",         "Delete",            "Edit" },
+        { "Enter",                 "Press the Enter key",                        "keystroke",         "Enter",             "Edit" },
         { "Paste",                 "Paste clipboard content",                    "keystroke",         "Ctrl+V",            "Edit" },
         { "Redo",                  "Redo last undone action",                    "keystroke",         "Ctrl+Shift+Z",      "Edit" },
         { "Undo",                  "Undo the last action",                       "keystroke",         "Ctrl+Z",            "Edit" },
